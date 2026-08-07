@@ -1,0 +1,72 @@
+# Universal Shift Register using Verilog HDL
+
+## Overview
+
+A Universal Shift Register is a sequential circuit capable of performing
+multiple operations based on the control inputs.
+
+This project implements a 4-bit Universal Shift Register using Verilog HDL.
+
+## Features
+
+- Hold operation
+- Shift Right
+- Shift Left
+- Parallel Load
+- Asynchronous Reset
+- 4-bit Register
+- Verilog Testbench Included
+- Simulation Waveform
+
+## Operation Table
+
+| S1 | S0 | Operation |
+|----|----|-----------|
+| 0  | 0  | Hold |
+| 0  | 1  | Shift Right |
+| 1  | 0  | Shift Left |
+| 1  | 1  | Parallel Load |
+
+## Files
+
+| File | Description |
+|------|-------------|
+| universal_shift_register.v | Verilog Design |
+| universal_shift_register_tb.v | Testbench |
+| universal_shift_register.vcd | Simulation Waveform |
+| waveform.png | GTKWave Screenshot |
+
+## Software Required
+
+- Icarus Verilog
+- GTKWave
+
+## Compilation
+
+```bash
+iverilog -o usr universal_shift_register.v universal_shift_register_tb.v
+```
+
+## Run Simulation
+
+```bash
+vvp usr
+```
+
+## Open Waveform
+
+```bash
+gtkwave universal_shift_register.vcd
+```
+
+## Expected Operations
+
+- Reset register to 0000
+- Parallel Load 1010
+- Shift Right
+- Shift Left
+- Hold
+
+## Author
+
+Your Name
